@@ -1,0 +1,5 @@
+interface:
+  display_name: "Super team"
+  short_description: "Design, build, verify and review pipeline"
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,5 @@
+interface:
+  display_name: "Best of N"
+  short_description: "Parallel attempts, a check keeps the best"
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,5 @@
+interface:
+  display_name: "Reviewer team"
+  short_description: "Focused reviewers, fix blockers, re-review"
+policy:
+  allow_implicit_invocation: false

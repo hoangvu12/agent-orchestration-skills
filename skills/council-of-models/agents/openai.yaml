@@ -1,0 +1,5 @@
+interface:
+  display_name: "Council of models"
+  short_description: "Three providers propose and blind-vote a design"
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,5 @@
+interface:
+  display_name: "Orchestrate"
+  short_description: "Pick and run the right agent pattern"
+policy:
+  allow_implicit_invocation: true

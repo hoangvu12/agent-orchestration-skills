@@ -1,0 +1,5 @@
+interface:
+  display_name: "Builder + verifier"
+  short_description: "Build, then a fresh agent proves it works"
+policy:
+  allow_implicit_invocation: false

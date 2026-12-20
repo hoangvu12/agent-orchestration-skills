@@ -1,0 +1,5 @@
+interface:
+  display_name: "Lanes"
+  short_description: "Split independent work across parallel agents"
+policy:
+  allow_implicit_invocation: false
